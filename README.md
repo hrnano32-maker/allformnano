@@ -1,6 +1,6 @@
 # ศูนย์รวมแบบฟอร์มบริษัท นาโน มิเรอร์
 
-เว็บแอปศูนย์รวมแบบฟอร์ม 8 รายการ รองรับการติดตั้งบน Android และ iPhone
+เว็บแอปศูนย์รวมแบบฟอร์ม 11 รายการ รองรับการติดตั้งบน Android และ iPhone
 
 เปิด GitHub Pages ที่ Settings → Pages → Deploy from a branch → main → / (root) → Save
 
